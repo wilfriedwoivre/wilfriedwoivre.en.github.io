@@ -2,7 +2,7 @@
 layout: post
 title: Azure DNS Private Resolver - Regional resolvers vs centralized Azure Firewall DNS proxy
 date: 2026-11-19
-categories: [ "Azure", "Network", "DNS Private Resolver", "Azure Firewall" ]
+categories: [ "Azure", "Network", "DNS Private Resolver" ]
 comments_id: 74 
 ---
 
