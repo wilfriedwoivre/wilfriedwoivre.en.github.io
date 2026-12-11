@@ -3,7 +3,7 @@ layout: post
 title: Azure DNS Private Resolver - Regional resolvers vs centralized Azure Firewall DNS proxy
 date: 2026-11-19
 categories: [ "Azure", "Network", "DNS Private Resolver", "Azure Firewall" ]
-githubcommentIdtoreplace: 
+comments_id: 74 
 ---
 
 DNS is the part of a hub and spoke that is something easy until Private Endpoints break something. Add a second region and a new question shows up: do you deploy an Azure DNS Private Resolver in every regional hub, or one centralized DNS layer that all spokes of all regions point at?
