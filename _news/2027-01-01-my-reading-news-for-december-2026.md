@@ -1,7 +1,7 @@
 ---
 layout: news
 title: My reading news for December 2026
-date: 2026-12-18
+date: 2026-12-19
 ---
 
 Here is a the list of reading news i share on December 2026.
@@ -20,4 +20,5 @@ All of this list are a little messy, in the future i will try to sort them by ca
 - [[Launched] Generally Available: Terraform support for Azure HorizonDB](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=578291)
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/)
 - [[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=582477)
+- [[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=583641)
 
