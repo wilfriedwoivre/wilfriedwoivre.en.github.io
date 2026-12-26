@@ -1,7 +1,7 @@
 ---
 layout: news
 title: My reading news for December 2026
-date: 2026-12-25
+date: 2026-12-26
 ---
 
 Here is a the list of reading news i share on December 2026.
